@@ -1,0 +1,27 @@
+name: Validate Home Assistant Config
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check-config:
+    name: Check configuration
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Ensure secrets file exists
+        run: |
+          if [ ! -f secrets.yaml ]; then
+            touch secrets.yaml
+          fi
+
+      - name: Validate configuration
+        run: |
+          docker run --rm \
+            -v "${{ github.workspace }}:/config" \
+            ghcr.io/home-assistant/home-assistant:stable \
+            python -m homeassistant --script check_config --config /config
