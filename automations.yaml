@@ -1,0 +1,11 @@
+- id: '1783400610717'
+  alias: Turn Off All Lights
+  description: ''
+  triggers: []
+  conditions: []
+  actions:
+  - action: light.turn_off
+    target:
+      entity_id: all
+    data: {}
+  mode: single
