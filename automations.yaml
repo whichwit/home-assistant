@@ -9,3 +9,16 @@
       entity_id: all
     data: {}
   mode: single
+- id: '1783400610718'
+  alias: Turn Off Outdoor Lights At Midnight
+  description: Turn off lights in the Outdoor area every day at midnight.
+  triggers:
+  - trigger: time
+    at: 00:00:00
+  conditions: []
+  actions:
+  - action: light.turn_off
+    target:
+      area_id: porch
+    data: {}
+  mode: single
