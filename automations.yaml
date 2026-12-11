@@ -22,3 +22,34 @@
       area_id: porch
     data: {}
   mode: single
+- id: '1783400610719'
+  alias: Dusk
+  description: Turn on the Garage Coach Light at civil dusk, when the sun drops 6° below the horizon and outdoor visibility is much reduced.
+  triggers:
+  - trigger: numeric_state
+    entity_id: sensor.sun_solar_elevation
+    below: -6
+  conditions:
+  - condition: state
+    entity_id: binary_sensor.sun_solar_rising
+    state: 'off'
+  actions:
+  - action: switch.turn_on
+    target:
+      entity_id: switch.shelly1pmminig4_7c2c676de63c_garage_coach_light
+    data: {}
+  mode: single
+- id: '1783400610720'
+  alias: Dawn
+  description: Turn off the Garage Coach Light 15 minutes before civil dawn.
+  triggers:
+  - trigger: template
+    value_template: >-
+      {{ now() >= as_datetime(states('sensor.sun_next_dawn')) - timedelta(minutes=15) }}
+  conditions: []
+  actions:
+  - action: switch.turn_off
+    target:
+      entity_id: switch.shelly1pmminig4_7c2c676de63c_garage_coach_light
+    data: {}
+  mode: single
