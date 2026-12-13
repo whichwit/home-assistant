@@ -124,3 +124,9 @@ lbp_frontalface.xml
 !.storage/core.device_registry
 !.storage/core.entity_registry
 !.storage/core.area_registry
+!.storage/core.floor_registry
+!.storage/core.label_registry
+!.storage/lovelace
+!.storage/lovelace.*
+!.storage/lovelace_dashboards
+!.storage/lovelace_resources
