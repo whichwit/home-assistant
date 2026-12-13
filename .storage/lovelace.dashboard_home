@@ -63,44 +63,6 @@
                   "grid_options": {
                     "columns": 12
                   }
-                },
-                {
-                  "type": "tile",
-                  "entity": "script.all_lights_off",
-                  "name": "Automations & scripts",
-                  "icon": "mdi:robot",
-                  "hide_state": true,
-                  "color": "blue",
-                  "tap_action": {
-                    "action": "navigate",
-                    "navigation_path": "/dashboard-home/automations"
-                  },
-                  "icon_tap_action": {
-                    "action": "navigate",
-                    "navigation_path": "/dashboard-home/automations"
-                  },
-                  "grid_options": {
-                    "columns": 6
-                  }
-                },
-                {
-                  "type": "tile",
-                  "entity": "script.all_lights_off",
-                  "name": "All rooms & devices",
-                  "icon": "mdi:view-dashboard-variant",
-                  "hide_state": true,
-                  "color": "grey",
-                  "tap_action": {
-                    "action": "navigate",
-                    "navigation_path": "/home/overview"
-                  },
-                  "icon_tap_action": {
-                    "action": "navigate",
-                    "navigation_path": "/home/overview"
-                  },
-                  "grid_options": {
-                    "columns": 6
-                  }
                 }
               ]
             },
@@ -207,14 +169,6 @@
                   "name": "Downlights"
                 },
                 {
-                  "type": "media-control",
-                  "entity": "media_player.living_room_living_room_apple_tv",
-                  "name": "Apple TV",
-                  "grid_options": {
-                    "columns": 12
-                  }
-                },
-                {
                   "type": "tile",
                   "entity": "media_player.living_room_arc_living_room_arc",
                   "name": "Sonos Arc",
@@ -230,6 +184,96 @@
                 }
               ]
             },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Master suite",
+                  "icon": "mdi:bed-king",
+                  "heading_style": "title"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.master_bedroom_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Bedroom"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.master_bathroom_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Bathroom"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.master_closet_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Closet"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.master_hall_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Hall"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.bathroom_bathroom",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Vanity lamp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Secondary",
+          "path": "secondary",
+          "icon": "mdi:view-grid-outline",
+          "type": "sections",
+          "max_columns": 3,
+          "sections": [
             {
               "type": "grid",
               "cards": [
@@ -366,87 +410,6 @@
               "cards": [
                 {
                   "type": "heading",
-                  "heading": "Master suite",
-                  "icon": "mdi:bed-king",
-                  "heading_style": "title"
-                },
-                {
-                  "type": "tile",
-                  "entity": "light.master_bedroom_lights",
-                  "features_position": "inline",
-                  "features": [
-                    {
-                      "type": "light-brightness"
-                    }
-                  ],
-                  "grid_options": {
-                    "columns": 6
-                  },
-                  "name": "Bedroom"
-                },
-                {
-                  "type": "tile",
-                  "entity": "light.master_bathroom_lights",
-                  "features_position": "inline",
-                  "features": [
-                    {
-                      "type": "light-brightness"
-                    }
-                  ],
-                  "grid_options": {
-                    "columns": 6
-                  },
-                  "name": "Bathroom"
-                },
-                {
-                  "type": "tile",
-                  "entity": "light.master_closet_lights",
-                  "features_position": "inline",
-                  "features": [
-                    {
-                      "type": "light-brightness"
-                    }
-                  ],
-                  "grid_options": {
-                    "columns": 6
-                  },
-                  "name": "Closet"
-                },
-                {
-                  "type": "tile",
-                  "entity": "light.master_hall_lights",
-                  "features_position": "inline",
-                  "features": [
-                    {
-                      "type": "light-brightness"
-                    }
-                  ],
-                  "grid_options": {
-                    "columns": 6
-                  },
-                  "name": "Hall"
-                },
-                {
-                  "type": "tile",
-                  "entity": "light.bathroom_bathroom",
-                  "features_position": "inline",
-                  "features": [
-                    {
-                      "type": "light-brightness"
-                    }
-                  ],
-                  "grid_options": {
-                    "columns": 6
-                  },
-                  "name": "Vanity lamp"
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
                   "heading": "Second floor",
                   "icon": "mdi:home-floor-2",
                   "heading_style": "title"
@@ -515,34 +478,6 @@
                     "columns": 6
                   },
                   "name": "Porch"
-                },
-                {
-                  "type": "picture-entity",
-                  "entity": "camera.front_porch_high_resolution_channel",
-                  "name": "Front Porch",
-                  "camera_view": "auto",
-                  "show_state": false,
-                  "show_name": true,
-                  "tap_action": {
-                    "action": "more-info"
-                  },
-                  "grid_options": {
-                    "columns": 12
-                  }
-                },
-                {
-                  "type": "picture-entity",
-                  "entity": "camera.garage_high_resolution_channel",
-                  "name": "Garage",
-                  "camera_view": "auto",
-                  "show_state": false,
-                  "show_name": true,
-                  "tap_action": {
-                    "action": "more-info"
-                  },
-                  "grid_options": {
-                    "columns": 12
-                  }
                 }
               ]
             }
