@@ -1,6 +1,6 @@
 - id: '1783400610718'
   alias: Midnight
-  description: Turn off all lights, the Garage Switch and the Garage Coach Light every day at midnight.
+  description: Turn off all lights, the Outdoor Plug and the Garage Coach Light every day at midnight.
   triggers:
   - trigger: time
     at: 00:00:00
@@ -10,12 +10,12 @@
     data: {}
   - action: switch.turn_off
     target:
-      entity_id: switch.shelly1pmminig4_7c2c676de63c_garage_coach_light
+      entity_id: switch.coach_light
     data: {}
   mode: single
 - id: '1783400610719'
   alias: Dusk
-  description: Turn on the Garage Coach Light and the Garage Switch at civil dusk, when the sun drops 6° below the horizon and outdoor visibility is much reduced.
+  description: Turn on the Garage Coach Light and the Outdoor Plug at civil dusk, when the sun drops 6° below the horizon and outdoor visibility is much reduced.
   triggers:
   - trigger: numeric_state
     entity_id: sensor.sun_solar_elevation
@@ -28,7 +28,7 @@
   - action: switch.turn_on
     target:
       entity_id:
-      - switch.shelly1pmminig4_7c2c676de63c_garage_coach_light
-      - switch.garage_switch
+      - switch.coach_light
+      - switch.outdoor_plug
     data: {}
   mode: single
