@@ -1,0 +1,66 @@
+- id: '1783400610801'
+  name: Theater
+  icon: mdi:movie-open
+  metadata: {}
+  entities:
+    light.central_lights:
+      state: 'off'
+    light.living_room_central_color_1:
+      state: 'on'
+      brightness: 26
+      color_mode: color_temp
+      color_temp_kelvin: 2200
+    light.living_room_central_color_2:
+      state: 'on'
+      brightness: 26
+      color_mode: color_temp
+      color_temp_kelvin: 2200
+    light.living_room_central_color_3:
+      state: 'on'
+      brightness: 13
+      color_mode: color_temp
+      color_temp_kelvin: 2200
+    light.living_room_central_color_4:
+      state: 'on'
+      brightness: 13
+      color_mode: color_temp
+      color_temp_kelvin: 2200
+    light.kitchen_kitchen:
+      state: 'on'
+      brightness: 20
+      color_mode: color_temp
+      color_temp_kelvin: 2200
+    light.island_lights:
+      state: 'off'
+    light.lesson_room_lights:
+      state: 'off'
+    light.foyer_lights:
+      state: 'off'
+- id: '1783400610802'
+  name: Living Room Bright
+  icon: mdi:white-balance-sunny
+  metadata: {}
+  entities:
+    light.central_lights:
+      state: 'on'
+      brightness: 255
+    light.living_room_central_color_1:
+      state: 'on'
+      brightness: 255
+      color_mode: color_temp
+      color_temp_kelvin: 4000
+    light.living_room_central_color_2:
+      state: 'on'
+      brightness: 255
+      color_mode: color_temp
+      color_temp_kelvin: 4000
+    light.living_room_central_color_3:
+      state: 'on'
+      brightness: 255
+      color_mode: color_temp
+      color_temp_kelvin: 4000
+    light.living_room_central_color_4:
+      state: 'on'
+      brightness: 255
+      color_mode: color_temp
+      color_temp_kelvin: 4000
