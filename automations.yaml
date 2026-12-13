@@ -15,7 +15,7 @@
   mode: single
 - id: '1783400610719'
   alias: Dusk
-  description: Turn on the Garage Coach Light and the Outdoor Plug at civil dusk, when the sun drops 6° below the horizon and outdoor visibility is much reduced.
+  description: Turn on the Garage Coach Light, the Outdoor Plug and the Island Lights at civil dusk, when the sun drops 6° below the horizon and outdoor visibility is much reduced.
   triggers:
   - trigger: numeric_state
     entity_id: sensor.sun_solar_elevation
@@ -30,5 +30,32 @@
       entity_id:
       - switch.coach_light
       - switch.outdoor_plug
+    data: {}
+  - action: light.turn_on
+    target:
+      entity_id: light.island_lights
+    data:
+      transition: 5
+  mode: single
+- id: '1783400610721'
+  alias: Weekday Morning
+  description: At 10:00 on weekdays, turn off all lights, the Outdoor Plug and the Garage Coach Light in case they were left on.
+  triggers:
+  - trigger: time
+    at: '10:00:00'
+  conditions:
+  - condition: time
+    weekday:
+    - mon
+    - tue
+    - wed
+    - thu
+    - fri
+  actions:
+  - action: script.all_lights_off
+    data: {}
+  - action: switch.turn_off
+    target:
+      entity_id: switch.coach_light
     data: {}
   mode: single

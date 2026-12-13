@@ -1,13 +1,21 @@
 all_lights_off:
   alias: All Lights Off
-  description: Turn off every light and the Outdoor Plug. Leaves the Garage Coach Light alone.
+  description: Turn off every light and the Outdoor Plug. Lights fade over 5 seconds, Master Suite lights over 20 seconds. Leaves the Garage Coach Light alone.
   icon: mdi:lightbulb-group-off
   mode: single
   sequence:
   - action: light.turn_off
     target:
-      entity_id: all
-    data: {}
+      area_id: master_suite
+    data:
+      transition: 20
+  - action: light.turn_off
+    target:
+      entity_id: >-
+        {{ states.light | map(attribute='entity_id')
+           | reject('in', area_entities('master_suite')) | list }}
+    data:
+      transition: 5
   - action: switch.turn_off
     target:
       entity_id: switch.outdoor_plug
