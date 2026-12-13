@@ -63,6 +63,44 @@
                   "grid_options": {
                     "columns": 12
                   }
+                },
+                {
+                  "type": "tile",
+                  "entity": "script.all_lights_off",
+                  "name": "Automations & scripts",
+                  "icon": "mdi:robot",
+                  "hide_state": true,
+                  "color": "blue",
+                  "tap_action": {
+                    "action": "navigate",
+                    "navigation_path": "/dashboard-home/automations"
+                  },
+                  "icon_tap_action": {
+                    "action": "navigate",
+                    "navigation_path": "/dashboard-home/automations"
+                  },
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "script.all_lights_off",
+                  "name": "All rooms & devices",
+                  "icon": "mdi:view-dashboard-variant",
+                  "hide_state": true,
+                  "color": "grey",
+                  "tap_action": {
+                    "action": "navigate",
+                    "navigation_path": "/home/overview"
+                  },
+                  "icon_tap_action": {
+                    "action": "navigate",
+                    "navigation_path": "/home/overview"
+                  },
+                  "grid_options": {
+                    "columns": 6
+                  }
                 }
               ]
             },
@@ -471,7 +509,16 @@
                   "name": "Porch"
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "title": "Automations",
+          "path": "automations",
+          "icon": "mdi:robot",
+          "type": "sections",
+          "max_columns": 3,
+          "sections": [
             {
               "type": "grid",
               "cards": [
@@ -482,9 +529,17 @@
                   "heading_style": "title"
                 },
                 {
+                  "type": "markdown",
+                  "content": "Tap to **run now**. Tap the icon to **turn on/off**. Hold for details.",
+                  "text_only": true
+                },
+                {
                   "type": "tile",
                   "entity": "automation.dusk",
-                  "vertical": false,
+                  "state_content": [
+                    "state",
+                    "last_triggered"
+                  ],
                   "tap_action": {
                     "action": "perform-action",
                     "perform_action": "automation.trigger",
@@ -495,20 +550,23 @@
                       "text": "Run this automation now?"
                     }
                   },
-                  "hold_action": {
-                    "action": "more-info"
-                  },
                   "icon_tap_action": {
                     "action": "toggle"
                   },
+                  "hold_action": {
+                    "action": "more-info"
+                  },
                   "grid_options": {
-                    "columns": 6
+                    "columns": 12
                   }
                 },
                 {
                   "type": "tile",
                   "entity": "automation.midnight",
-                  "vertical": false,
+                  "state_content": [
+                    "state",
+                    "last_triggered"
+                  ],
                   "tap_action": {
                     "action": "perform-action",
                     "perform_action": "automation.trigger",
@@ -519,20 +577,23 @@
                       "text": "Run this automation now?"
                     }
                   },
-                  "hold_action": {
-                    "action": "more-info"
-                  },
                   "icon_tap_action": {
                     "action": "toggle"
                   },
+                  "hold_action": {
+                    "action": "more-info"
+                  },
                   "grid_options": {
-                    "columns": 6
+                    "columns": 12
                   }
                 },
                 {
                   "type": "tile",
                   "entity": "automation.weekday_morning",
-                  "vertical": false,
+                  "state_content": [
+                    "state",
+                    "last_triggered"
+                  ],
                   "tap_action": {
                     "action": "perform-action",
                     "perform_action": "automation.trigger",
@@ -543,28 +604,226 @@
                       "text": "Run this automation now?"
                     }
                   },
+                  "icon_tap_action": {
+                    "action": "toggle"
+                  },
                   "hold_action": {
                     "action": "more-info"
                   },
+                  "grid_options": {
+                    "columns": 12
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "automation.weekday_stair_lights",
+                  "state_content": [
+                    "state",
+                    "last_triggered"
+                  ],
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "automation.trigger",
+                    "target": {
+                      "entity_id": "automation.weekday_stair_lights"
+                    },
+                    "confirmation": {
+                      "text": "Run this automation now?"
+                    }
+                  },
                   "icon_tap_action": {
                     "action": "toggle"
+                  },
+                  "hold_action": {
+                    "action": "more-info"
+                  },
+                  "grid_options": {
+                    "columns": 12
+                  }
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Scripts",
+                  "icon": "mdi:script-text",
+                  "heading_style": "title"
+                },
+                {
+                  "type": "tile",
+                  "entity": "script.all_lights_off",
+                  "color": "red",
+                  "state_content": [
+                    "last_triggered"
+                  ],
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "script.turn_on",
+                    "target": {
+                      "entity_id": "script.all_lights_off"
+                    },
+                    "confirmation": {
+                      "text": "Run this script now?"
+                    }
+                  },
+                  "icon_tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "script.turn_on",
+                    "target": {
+                      "entity_id": "script.all_lights_off"
+                    },
+                    "confirmation": {
+                      "text": "Run this script now?"
+                    }
+                  },
+                  "hold_action": {
+                    "action": "more-info"
+                  },
+                  "grid_options": {
+                    "columns": 12
+                  }
+                },
+                {
+                  "type": "heading",
+                  "heading": "Scenes",
+                  "icon": "mdi:palette",
+                  "heading_style": "title"
+                },
+                {
+                  "type": "tile",
+                  "entity": "scene.theater",
+                  "name": "Theater",
+                  "color": "deep-purple",
+                  "hide_state": true,
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "scene.turn_on",
+                    "target": {
+                      "entity_id": "scene.theater"
+                    },
+                    "data": {
+                      "transition": 5
+                    }
+                  },
+                  "icon_tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "scene.turn_on",
+                    "target": {
+                      "entity_id": "scene.theater"
+                    },
+                    "data": {
+                      "transition": 5
+                    }
+                  },
+                  "hold_action": {
+                    "action": "more-info"
                   },
                   "grid_options": {
                     "columns": 6
                   }
                 },
                 {
-                  "type": "button",
-                  "name": "All rooms & devices",
-                  "icon": "mdi:view-dashboard-variant",
-                  "show_state": false,
+                  "type": "tile",
+                  "entity": "scene.living_room_bright",
+                  "name": "Living Room Bright",
+                  "color": "amber",
+                  "hide_state": true,
                   "tap_action": {
-                    "action": "navigate",
-                    "navigation_path": "/home/overview"
+                    "action": "perform-action",
+                    "perform_action": "scene.turn_on",
+                    "target": {
+                      "entity_id": "scene.living_room_bright"
+                    },
+                    "data": {
+                      "transition": 5
+                    }
+                  },
+                  "icon_tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "scene.turn_on",
+                    "target": {
+                      "entity_id": "scene.living_room_bright"
+                    },
+                    "data": {
+                      "transition": 5
+                    }
+                  },
+                  "hold_action": {
+                    "action": "more-info"
                   },
                   "grid_options": {
-                    "columns": 6,
-                    "rows": 1
+                    "columns": 6
+                  }
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Manage",
+                  "icon": "mdi:cog",
+                  "heading_style": "title"
+                },
+                {
+                  "type": "tile",
+                  "entity": "automation.dusk",
+                  "name": "Edit automations",
+                  "icon": "mdi:pencil",
+                  "hide_state": true,
+                  "color": "grey",
+                  "tap_action": {
+                    "action": "navigate",
+                    "navigation_path": "/config/automation/dashboard"
+                  },
+                  "icon_tap_action": {
+                    "action": "navigate",
+                    "navigation_path": "/config/automation/dashboard"
+                  },
+                  "grid_options": {
+                    "columns": 12
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "script.all_lights_off",
+                  "name": "Edit scripts",
+                  "icon": "mdi:pencil",
+                  "hide_state": true,
+                  "color": "grey",
+                  "tap_action": {
+                    "action": "navigate",
+                    "navigation_path": "/config/script/dashboard"
+                  },
+                  "icon_tap_action": {
+                    "action": "navigate",
+                    "navigation_path": "/config/script/dashboard"
+                  },
+                  "grid_options": {
+                    "columns": 12
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "scene.theater",
+                  "name": "Edit scenes",
+                  "icon": "mdi:pencil",
+                  "hide_state": true,
+                  "color": "grey",
+                  "tap_action": {
+                    "action": "navigate",
+                    "navigation_path": "/config/scene/dashboard"
+                  },
+                  "icon_tap_action": {
+                    "action": "navigate",
+                    "navigation_path": "/config/scene/dashboard"
+                  },
+                  "grid_options": {
+                    "columns": 12
                   }
                 }
               ]
