@@ -409,6 +409,33 @@
                   "grid_options": {
                     "columns": 6
                   }
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.corner_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.corner_bathroom_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Corner Bathroom"
                 }
               ]
             },
