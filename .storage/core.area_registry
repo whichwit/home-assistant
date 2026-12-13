@@ -253,58 +253,6 @@
       },
       {
         "aliases": [],
-        "floor_id": "first_floor",
-        "humidity_entity_id": null,
-        "icon": null,
-        "id": "master_bedroom",
-        "labels": [],
-        "name": "Master Bedroom",
-        "picture": null,
-        "temperature_entity_id": null,
-        "created_at": "2026-12-13T00:45:15.602399+00:00",
-        "modified_at": "2026-12-13T00:45:15.602405+00:00"
-      },
-      {
-        "aliases": [],
-        "floor_id": "first_floor",
-        "humidity_entity_id": null,
-        "icon": null,
-        "id": "master_bathroom",
-        "labels": [],
-        "name": "Master Bathroom",
-        "picture": null,
-        "temperature_entity_id": null,
-        "created_at": "2026-12-13T00:45:15.647031+00:00",
-        "modified_at": "2026-12-13T00:45:15.647037+00:00"
-      },
-      {
-        "aliases": [],
-        "floor_id": "first_floor",
-        "humidity_entity_id": null,
-        "icon": null,
-        "id": "master_closet",
-        "labels": [],
-        "name": "Master Closet",
-        "picture": null,
-        "temperature_entity_id": null,
-        "created_at": "2026-12-13T00:45:15.691410+00:00",
-        "modified_at": "2026-12-13T00:45:15.691417+00:00"
-      },
-      {
-        "aliases": [],
-        "floor_id": "first_floor",
-        "humidity_entity_id": null,
-        "icon": null,
-        "id": "master_hall",
-        "labels": [],
-        "name": "Master Hall",
-        "picture": null,
-        "temperature_entity_id": null,
-        "created_at": "2026-12-13T00:45:15.734708+00:00",
-        "modified_at": "2026-12-13T00:45:15.734714+00:00"
-      },
-      {
-        "aliases": [],
         "floor_id": "basement",
         "humidity_entity_id": null,
         "icon": null,
@@ -354,6 +302,19 @@
         "temperature_entity_id": null,
         "created_at": "2026-12-13T00:45:15.908506+00:00",
         "modified_at": "2026-12-13T00:45:15.908512+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "first_floor",
+        "humidity_entity_id": null,
+        "icon": "mdi:bed-king",
+        "id": "master_suite",
+        "labels": [],
+        "name": "Master Suite",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:51:25.259808+00:00",
+        "modified_at": "2026-12-13T00:51:25.259814+00:00"
       }
     ]
   }
