@@ -31,7 +31,7 @@ upnp.log
 .HA_VERSION
 .ha_run.lock
 .cloud/
-.storage/
+.storage/*
 .ip_authenticated.yaml
 .config_entries.json
 ip_bans.yaml
