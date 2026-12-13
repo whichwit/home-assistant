@@ -138,7 +138,7 @@
                 {
                   "type": "tile",
                   "entity": "light.central_lights",
-                  "features_position": "inline",
+                  "features_position": "bottom",
                   "features": [
                     {
                       "type": "light-brightness"
@@ -151,7 +151,7 @@
                 {
                   "type": "tile",
                   "entity": "light.living_room_living_room",
-                  "features_position": "inline",
+                  "features_position": "bottom",
                   "features": [
                     {
                       "type": "light-brightness"
@@ -190,12 +190,6 @@
                 {
                   "type": "tile",
                   "entity": "light.master_bedroom_lights",
-                  "features_position": "inline",
-                  "features": [
-                    {
-                      "type": "light-brightness"
-                    }
-                  ],
                   "grid_options": {
                     "columns": 6
                   },
@@ -204,12 +198,6 @@
                 {
                   "type": "tile",
                   "entity": "light.master_bathroom_lights",
-                  "features_position": "inline",
-                  "features": [
-                    {
-                      "type": "light-brightness"
-                    }
-                  ],
                   "grid_options": {
                     "columns": 6
                   },
@@ -218,44 +206,32 @@
                 {
                   "type": "tile",
                   "entity": "light.master_closet_lights",
-                  "features_position": "inline",
-                  "features": [
-                    {
-                      "type": "light-brightness"
-                    }
-                  ],
                   "grid_options": {
-                    "columns": 6
+                    "columns": 4,
+                    "rows": 2
                   },
-                  "name": "Closet"
+                  "name": "Closet",
+                  "vertical": true
                 },
                 {
                   "type": "tile",
                   "entity": "light.master_hall_lights",
-                  "features_position": "inline",
-                  "features": [
-                    {
-                      "type": "light-brightness"
-                    }
-                  ],
                   "grid_options": {
-                    "columns": 6
+                    "columns": 4,
+                    "rows": 2
                   },
-                  "name": "Hall"
+                  "name": "Hall",
+                  "vertical": true
                 },
                 {
                   "type": "tile",
                   "entity": "light.bathroom_bathroom",
-                  "features_position": "inline",
-                  "features": [
-                    {
-                      "type": "light-brightness"
-                    }
-                  ],
                   "grid_options": {
-                    "columns": 6
+                    "columns": 4,
+                    "rows": 2
                   },
-                  "name": "Vanity lamp"
+                  "name": "Vanity lamp",
+                  "vertical": true
                 }
               ]
             }
