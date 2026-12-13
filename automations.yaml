@@ -61,7 +61,7 @@
   mode: single
 - id: '1783400610722'
   alias: Weekday Stair Lights
-  description: Turn the Stair Lights on at 25% from 6:30 to 7:30 on weekday mornings.
+  description: Turn the Stair Lights on at 25% from 6:30 to 7:30 on weekday mornings. At 7:30 they only turn off if still at about 25%, so a manual change is left alone.
   triggers:
   - trigger: time
     at: 06:30:00
@@ -92,6 +92,11 @@
     - conditions:
       - condition: trigger
         id: 'off'
+      - alias: Still at the morning 25% (not changed by hand)
+        condition: template
+        value_template: >-
+          {% set pct = (state_attr('light.stair_lights', 'brightness') | int(0)) / 2.55 %}
+          {{ is_state('light.stair_lights', 'on') and 23 <= pct <= 27 }}
       sequence:
       - action: light.turn_off
         target:
