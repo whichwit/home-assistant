@@ -878,45 +878,6 @@
               "cards": [
                 {
                   "type": "heading",
-                  "heading": "Outdoor",
-                  "icon": "mdi:tree",
-                  "heading_style": "title"
-                },
-                {
-                  "type": "picture-entity",
-                  "entity": "camera.front_porch_high_resolution_channel",
-                  "name": "Front Porch",
-                  "camera_view": "live",
-                  "show_state": false,
-                  "show_name": true,
-                  "tap_action": {
-                    "action": "more-info"
-                  },
-                  "grid_options": {
-                    "columns": 12
-                  }
-                },
-                {
-                  "type": "picture-entity",
-                  "entity": "camera.garage_high_resolution_channel",
-                  "name": "Garage",
-                  "camera_view": "live",
-                  "show_state": false,
-                  "show_name": true,
-                  "tap_action": {
-                    "action": "more-info"
-                  },
-                  "grid_options": {
-                    "columns": 12
-                  }
-                }
-              ]
-            },
-            {
-              "type": "grid",
-              "cards": [
-                {
-                  "type": "heading",
                   "heading": "Kids",
                   "icon": "mdi:bed",
                   "heading_style": "title"
@@ -939,6 +900,45 @@
                   "type": "picture-entity",
                   "entity": "camera.emma_s_room_high_resolution_channel",
                   "name": "Emma's Room",
+                  "camera_view": "live",
+                  "show_state": false,
+                  "show_name": true,
+                  "tap_action": {
+                    "action": "more-info"
+                  },
+                  "grid_options": {
+                    "columns": 12
+                  }
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Outdoor",
+                  "icon": "mdi:tree",
+                  "heading_style": "title"
+                },
+                {
+                  "type": "picture-entity",
+                  "entity": "camera.front_porch_high_resolution_channel",
+                  "name": "Front Porch",
+                  "camera_view": "live",
+                  "show_state": false,
+                  "show_name": true,
+                  "tap_action": {
+                    "action": "more-info"
+                  },
+                  "grid_options": {
+                    "columns": 12
+                  }
+                },
+                {
+                  "type": "picture-entity",
+                  "entity": "camera.garage_high_resolution_channel",
+                  "name": "Garage",
                   "camera_view": "live",
                   "show_state": false,
                   "show_name": true,
