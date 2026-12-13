@@ -191,9 +191,15 @@
                   "type": "tile",
                   "entity": "light.master_bedroom_lights",
                   "grid_options": {
-                    "columns": 6
+                    "columns": 12
                   },
-                  "name": "Bedroom"
+                  "name": "Bedroom",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "features_position": "inline"
                 },
                 {
                   "type": "tile",
@@ -207,31 +213,25 @@
                   "type": "tile",
                   "entity": "light.master_closet_lights",
                   "grid_options": {
-                    "columns": 4,
-                    "rows": 2
+                    "columns": 6
                   },
-                  "name": "Closet",
-                  "vertical": true
+                  "name": "Closet"
                 },
                 {
                   "type": "tile",
                   "entity": "light.master_hall_lights",
                   "grid_options": {
-                    "columns": 4,
-                    "rows": 2
+                    "columns": 6
                   },
-                  "name": "Hall",
-                  "vertical": true
+                  "name": "Hall"
                 },
                 {
                   "type": "tile",
                   "entity": "light.bathroom_bathroom",
                   "grid_options": {
-                    "columns": 4,
-                    "rows": 2
+                    "columns": 6
                   },
-                  "name": "Vanity lamp",
-                  "vertical": true
+                  "name": "Vanity lamp"
                 }
               ]
             }
