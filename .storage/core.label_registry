@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "minor_version": 2,
+  "key": "core.label_registry",
+  "data": {
+    "labels": [
+      {
+        "color": null,
+        "description": null,
+        "icon": "mdi:truck-delivery",
+        "label_id": "mobile",
+        "name": "Mobile",
+        "created_at": "2026-12-13T00:46:04.114090+00:00",
+        "modified_at": "2026-12-13T00:46:04.114096+00:00"
+      }
+    ]
+  }
+}

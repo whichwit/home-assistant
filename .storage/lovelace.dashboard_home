@@ -1,0 +1,571 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace.dashboard_home",
+  "data": {
+    "config": {
+      "title": "Home",
+      "views": [
+        {
+          "title": "Home",
+          "path": "home",
+          "icon": "mdi:home-variant",
+          "type": "sections",
+          "max_columns": 4,
+          "badges": [
+            {
+              "type": "entity",
+              "entity": "sun.sun",
+              "show_state": true
+            },
+            {
+              "type": "entity",
+              "entity": "climate.upstairs",
+              "show_state": true,
+              "show_name": true,
+              "name": "Upstairs"
+            }
+          ],
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Quick actions",
+                  "icon": "mdi:lightning-bolt",
+                  "heading_style": "title"
+                },
+                {
+                  "type": "tile",
+                  "entity": "script.all_lights_off",
+                  "color": "red",
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "script.turn_on",
+                    "target": {
+                      "entity_id": "script.all_lights_off"
+                    },
+                    "confirmation": {
+                      "text": "Turn off all lights?"
+                    }
+                  },
+                  "icon_tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "script.turn_on",
+                    "target": {
+                      "entity_id": "script.all_lights_off"
+                    },
+                    "confirmation": {
+                      "text": "Turn off all lights?"
+                    }
+                  },
+                  "grid_options": {
+                    "columns": 12
+                  }
+                },
+                {
+                  "type": "heading",
+                  "heading": "Automations",
+                  "heading_style": "subtitle"
+                },
+                {
+                  "type": "tile",
+                  "entity": "automation.dusk",
+                  "vertical": false,
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "automation.trigger",
+                    "target": {
+                      "entity_id": "automation.dusk"
+                    },
+                    "confirmation": {
+                      "text": "Run this automation now?"
+                    }
+                  },
+                  "hold_action": {
+                    "action": "more-info"
+                  },
+                  "icon_tap_action": {
+                    "action": "toggle"
+                  },
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "automation.midnight",
+                  "vertical": false,
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "automation.trigger",
+                    "target": {
+                      "entity_id": "automation.midnight"
+                    },
+                    "confirmation": {
+                      "text": "Run this automation now?"
+                    }
+                  },
+                  "hold_action": {
+                    "action": "more-info"
+                  },
+                  "icon_tap_action": {
+                    "action": "toggle"
+                  },
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "automation.weekday_morning",
+                  "vertical": false,
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "automation.trigger",
+                    "target": {
+                      "entity_id": "automation.weekday_morning"
+                    },
+                    "confirmation": {
+                      "text": "Run this automation now?"
+                    }
+                  },
+                  "hold_action": {
+                    "action": "more-info"
+                  },
+                  "icon_tap_action": {
+                    "action": "toggle"
+                  },
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "button",
+                  "name": "All rooms & devices",
+                  "icon": "mdi:view-dashboard-variant",
+                  "show_state": false,
+                  "tap_action": {
+                    "action": "navigate",
+                    "navigation_path": "/home/overview"
+                  },
+                  "grid_options": {
+                    "columns": 6,
+                    "rows": 1
+                  }
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Living Room",
+                  "icon": "mdi:sofa",
+                  "heading_style": "title"
+                },
+                {
+                  "type": "tile",
+                  "entity": "scene.theater",
+                  "name": "Theater",
+                  "color": "deep-purple",
+                  "icon_tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "scene.turn_on",
+                    "target": {
+                      "entity_id": "scene.theater"
+                    },
+                    "data": {
+                      "transition": 5
+                    }
+                  },
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "scene.turn_on",
+                    "target": {
+                      "entity_id": "scene.theater"
+                    },
+                    "data": {
+                      "transition": 5
+                    }
+                  },
+                  "hold_action": {
+                    "action": "more-info"
+                  },
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "hide_state": true
+                },
+                {
+                  "type": "tile",
+                  "entity": "scene.living_room_bright",
+                  "name": "Bright",
+                  "color": "amber",
+                  "icon_tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "scene.turn_on",
+                    "target": {
+                      "entity_id": "scene.living_room_bright"
+                    },
+                    "data": {
+                      "transition": 5
+                    }
+                  },
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "scene.turn_on",
+                    "target": {
+                      "entity_id": "scene.living_room_bright"
+                    },
+                    "data": {
+                      "transition": 5
+                    }
+                  },
+                  "hold_action": {
+                    "action": "more-info"
+                  },
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "hide_state": true
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.central_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.living_room_living_room",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Downlights"
+                },
+                {
+                  "type": "tile",
+                  "entity": "media_player.living_room_arc_living_room_arc",
+                  "name": "Sonos Arc",
+                  "features_position": "bottom",
+                  "features": [
+                    {
+                      "type": "media-player-volume-slider"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 12
+                  }
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "First floor",
+                  "icon": "mdi:home-floor-1",
+                  "heading_style": "title"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.island_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.kitchen_kitchen",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Kitchen"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.nook_nook",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Breakfast Nook"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.flex_room_flex_room",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Flex Room"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.lesson_room_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.study_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.foyer_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.entrance_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.stair_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  }
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Master suite",
+                  "icon": "mdi:bed-king",
+                  "heading_style": "title"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.master_bedroom_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Bedroom"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.master_bathroom_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Bathroom"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.master_closet_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Closet"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.master_hall_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Hall"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.bathroom_bathroom",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Vanity lamp"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Second floor",
+                  "icon": "mdi:home-floor-2",
+                  "heading_style": "title"
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.loft_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.middle_room_lights",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  }
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Outdoor",
+                  "icon": "mdi:tree",
+                  "heading_style": "title"
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.coach_light",
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "switch.outdoor_plug",
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.porch_porch",
+                  "features_position": "inline",
+                  "features": [
+                    {
+                      "type": "light-brightness"
+                    }
+                  ],
+                  "grid_options": {
+                    "columns": 6
+                  },
+                  "name": "Porch"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
