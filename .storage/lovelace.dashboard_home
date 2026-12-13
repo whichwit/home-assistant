@@ -63,97 +63,6 @@
                   "grid_options": {
                     "columns": 12
                   }
-                },
-                {
-                  "type": "heading",
-                  "heading": "Automations",
-                  "heading_style": "subtitle"
-                },
-                {
-                  "type": "tile",
-                  "entity": "automation.dusk",
-                  "vertical": false,
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "automation.trigger",
-                    "target": {
-                      "entity_id": "automation.dusk"
-                    },
-                    "confirmation": {
-                      "text": "Run this automation now?"
-                    }
-                  },
-                  "hold_action": {
-                    "action": "more-info"
-                  },
-                  "icon_tap_action": {
-                    "action": "toggle"
-                  },
-                  "grid_options": {
-                    "columns": 6
-                  }
-                },
-                {
-                  "type": "tile",
-                  "entity": "automation.midnight",
-                  "vertical": false,
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "automation.trigger",
-                    "target": {
-                      "entity_id": "automation.midnight"
-                    },
-                    "confirmation": {
-                      "text": "Run this automation now?"
-                    }
-                  },
-                  "hold_action": {
-                    "action": "more-info"
-                  },
-                  "icon_tap_action": {
-                    "action": "toggle"
-                  },
-                  "grid_options": {
-                    "columns": 6
-                  }
-                },
-                {
-                  "type": "tile",
-                  "entity": "automation.weekday_morning",
-                  "vertical": false,
-                  "tap_action": {
-                    "action": "perform-action",
-                    "perform_action": "automation.trigger",
-                    "target": {
-                      "entity_id": "automation.weekday_morning"
-                    },
-                    "confirmation": {
-                      "text": "Run this automation now?"
-                    }
-                  },
-                  "hold_action": {
-                    "action": "more-info"
-                  },
-                  "icon_tap_action": {
-                    "action": "toggle"
-                  },
-                  "grid_options": {
-                    "columns": 6
-                  }
-                },
-                {
-                  "type": "button",
-                  "name": "All rooms & devices",
-                  "icon": "mdi:view-dashboard-variant",
-                  "show_state": false,
-                  "tap_action": {
-                    "action": "navigate",
-                    "navigation_path": "/home/overview"
-                  },
-                  "grid_options": {
-                    "columns": 6,
-                    "rows": 1
-                  }
                 }
               ]
             },
@@ -560,6 +469,103 @@
                     "columns": 6
                   },
                   "name": "Porch"
+                }
+              ]
+            },
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Automations",
+                  "icon": "mdi:robot",
+                  "heading_style": "title"
+                },
+                {
+                  "type": "tile",
+                  "entity": "automation.dusk",
+                  "vertical": false,
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "automation.trigger",
+                    "target": {
+                      "entity_id": "automation.dusk"
+                    },
+                    "confirmation": {
+                      "text": "Run this automation now?"
+                    }
+                  },
+                  "hold_action": {
+                    "action": "more-info"
+                  },
+                  "icon_tap_action": {
+                    "action": "toggle"
+                  },
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "automation.midnight",
+                  "vertical": false,
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "automation.trigger",
+                    "target": {
+                      "entity_id": "automation.midnight"
+                    },
+                    "confirmation": {
+                      "text": "Run this automation now?"
+                    }
+                  },
+                  "hold_action": {
+                    "action": "more-info"
+                  },
+                  "icon_tap_action": {
+                    "action": "toggle"
+                  },
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "tile",
+                  "entity": "automation.weekday_morning",
+                  "vertical": false,
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "automation.trigger",
+                    "target": {
+                      "entity_id": "automation.weekday_morning"
+                    },
+                    "confirmation": {
+                      "text": "Run this automation now?"
+                    }
+                  },
+                  "hold_action": {
+                    "action": "more-info"
+                  },
+                  "icon_tap_action": {
+                    "action": "toggle"
+                  },
+                  "grid_options": {
+                    "columns": 6
+                  }
+                },
+                {
+                  "type": "button",
+                  "name": "All rooms & devices",
+                  "icon": "mdi:view-dashboard-variant",
+                  "show_state": false,
+                  "tap_action": {
+                    "action": "navigate",
+                    "navigation_path": "/home/overview"
+                  },
+                  "grid_options": {
+                    "columns": 6,
+                    "rows": 1
+                  }
                 }
               ]
             }
