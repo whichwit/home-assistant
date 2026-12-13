@@ -6,7 +6,7 @@
     "areas": [
       {
         "aliases": [],
-        "floor_id": "downstairs",
+        "floor_id": "first_floor",
         "humidity_entity_id": null,
         "icon": "mdi:sofa",
         "id": "living_room",
@@ -15,11 +15,11 @@
         "picture": null,
         "temperature_entity_id": null,
         "created_at": "2026-06-23T11:48:18.582468+00:00",
-        "modified_at": "2026-07-04T14:17:13.681810+00:00"
+        "modified_at": "2026-12-13T00:45:15.951822+00:00"
       },
       {
         "aliases": [],
-        "floor_id": "downstairs",
+        "floor_id": "first_floor",
         "humidity_entity_id": null,
         "icon": "mdi:stove",
         "id": "kitchen",
@@ -28,20 +28,7 @@
         "picture": null,
         "temperature_entity_id": null,
         "created_at": "2026-06-23T11:48:18.582616+00:00",
-        "modified_at": "2026-07-04T14:17:13.682450+00:00"
-      },
-      {
-        "aliases": [],
-        "floor_id": "downstairs",
-        "humidity_entity_id": null,
-        "icon": "mdi:bed",
-        "id": "bedroom",
-        "labels": [],
-        "name": "Master Bedroom",
-        "picture": null,
-        "temperature_entity_id": null,
-        "created_at": "2026-06-23T11:48:18.582676+00:00",
-        "modified_at": "2026-07-04T14:17:13.682237+00:00"
+        "modified_at": "2026-12-13T00:45:15.996079+00:00"
       },
       {
         "aliases": [],
@@ -58,33 +45,7 @@
       },
       {
         "aliases": [],
-        "floor_id": "upstairs",
-        "humidity_entity_id": "sensor.upstairs_humidity",
-        "icon": "mdi:bed",
-        "id": "upstairs",
-        "labels": [],
-        "name": "Corner Room",
-        "picture": null,
-        "temperature_entity_id": "sensor.upstairs_temperature",
-        "created_at": "2026-07-04T02:13:33.920171+00:00",
-        "modified_at": "2026-07-04T15:15:22.330917+00:00"
-      },
-      {
-        "aliases": [],
-        "floor_id": "basement",
-        "humidity_entity_id": null,
-        "icon": "mdi:eye-closed",
-        "id": "backend",
-        "labels": [],
-        "name": "Backend",
-        "picture": null,
-        "temperature_entity_id": null,
-        "created_at": "2026-07-04T13:59:51.934530+00:00",
-        "modified_at": "2026-07-04T14:18:05.988707+00:00"
-      },
-      {
-        "aliases": [],
-        "floor_id": "upstairs",
+        "floor_id": "second_floor",
         "humidity_entity_id": null,
         "icon": "mdi:bed",
         "id": "middle_room",
@@ -93,11 +54,11 @@
         "picture": null,
         "temperature_entity_id": null,
         "created_at": "2026-07-04T14:15:01.876545+00:00",
-        "modified_at": "2026-07-04T14:15:01.876552+00:00"
+        "modified_at": "2026-12-13T00:45:16.217531+00:00"
       },
       {
         "aliases": [],
-        "floor_id": "downstairs",
+        "floor_id": "first_floor",
         "humidity_entity_id": null,
         "icon": "mdi:function",
         "id": "flex_room",
@@ -106,11 +67,11 @@
         "picture": null,
         "temperature_entity_id": null,
         "created_at": "2026-07-04T14:20:42.947121+00:00",
-        "modified_at": "2026-07-04T15:15:53.282215+00:00"
+        "modified_at": "2026-12-13T00:45:16.041079+00:00"
       },
       {
         "aliases": [],
-        "floor_id": "outside",
+        "floor_id": "outdoor",
         "humidity_entity_id": null,
         "icon": "mdi:table-furniture",
         "id": "porch",
@@ -119,37 +80,11 @@
         "picture": null,
         "temperature_entity_id": null,
         "created_at": "2026-07-04T14:20:42.947587+00:00",
-        "modified_at": "2026-07-04T14:28:57.827023+00:00"
+        "modified_at": "2026-12-13T00:45:16.305180+00:00"
       },
       {
         "aliases": [],
-        "floor_id": "downstairs",
-        "humidity_entity_id": null,
-        "icon": "mdi:baguette",
-        "id": "nook",
-        "labels": [],
-        "name": "Nook",
-        "picture": null,
-        "temperature_entity_id": null,
-        "created_at": "2026-07-04T14:20:42.948648+00:00",
-        "modified_at": "2026-07-04T14:29:42.979048+00:00"
-      },
-      {
-        "aliases": [],
-        "floor_id": "downstairs",
-        "humidity_entity_id": null,
-        "icon": "mdi:shower",
-        "id": "bathroom",
-        "labels": [],
-        "name": "Master Bathroom",
-        "picture": null,
-        "temperature_entity_id": null,
-        "created_at": "2026-07-04T14:20:42.949035+00:00",
-        "modified_at": "2026-07-04T14:30:53.168063+00:00"
-      },
-      {
-        "aliases": [],
-        "floor_id": "upstairs",
+        "floor_id": "second_floor",
         "humidity_entity_id": null,
         "icon": "mdi:mushroom",
         "id": "loft",
@@ -158,11 +93,11 @@
         "picture": null,
         "temperature_entity_id": null,
         "created_at": "2026-07-04T15:14:35.095803+00:00",
-        "modified_at": "2026-07-04T15:14:35.095809+00:00"
+        "modified_at": "2026-12-13T00:45:16.172121+00:00"
       },
       {
         "aliases": [],
-        "floor_id": "upstairs",
+        "floor_id": "second_floor",
         "humidity_entity_id": null,
         "icon": "mdi:bed",
         "id": "guest_room",
@@ -171,24 +106,11 @@
         "picture": null,
         "temperature_entity_id": "sensor.smartsensor_temperature",
         "created_at": "2026-07-04T15:59:22.203473+00:00",
-        "modified_at": "2026-07-04T15:59:53.653289+00:00"
+        "modified_at": "2026-12-13T00:45:16.260807+00:00"
       },
       {
         "aliases": [],
-        "floor_id": "outside",
-        "humidity_entity_id": null,
-        "icon": "mdi:garage",
-        "id": "outdoor",
-        "labels": [],
-        "name": "Garage",
-        "picture": null,
-        "temperature_entity_id": null,
-        "created_at": "2026-12-11T21:54:44.801563+00:00",
-        "modified_at": "2026-12-11T21:58:24.411929+00:00"
-      },
-      {
-        "aliases": [],
-        "floor_id": null,
+        "floor_id": "first_floor",
         "humidity_entity_id": null,
         "icon": null,
         "id": "study",
@@ -197,11 +119,11 @@
         "picture": null,
         "temperature_entity_id": null,
         "created_at": "2026-12-12T22:51:32.969389+00:00",
-        "modified_at": "2026-12-12T22:51:32.969396+00:00"
+        "modified_at": "2026-12-13T00:45:16.085037+00:00"
       },
       {
         "aliases": [],
-        "floor_id": null,
+        "floor_id": "first_floor",
         "humidity_entity_id": null,
         "icon": null,
         "id": "entrance",
@@ -210,20 +132,228 @@
         "picture": null,
         "temperature_entity_id": null,
         "created_at": "2026-12-12T23:22:17.127009+00:00",
-        "modified_at": "2026-12-12T23:22:17.127017+00:00"
+        "modified_at": "2026-12-13T00:45:16.128061+00:00"
       },
       {
         "aliases": [],
-        "floor_id": null,
+        "floor_id": "second_floor",
         "humidity_entity_id": null,
         "icon": null,
-        "id": "upstairs_2",
+        "id": "corner_room",
         "labels": [],
-        "name": "Upstairs",
+        "name": "Corner Room",
         "picture": null,
         "temperature_entity_id": null,
-        "created_at": "2026-12-12T23:44:26.945024+00:00",
-        "modified_at": "2026-12-12T23:44:26.945032+00:00"
+        "created_at": "2026-12-13T00:45:15.203806+00:00",
+        "modified_at": "2026-12-13T00:45:15.203812+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "second_floor",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "corner_bathroom",
+        "labels": [],
+        "name": "Corner Bathroom",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.248182+00:00",
+        "modified_at": "2026-12-13T00:45:15.248189+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "second_floor",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "middle_bathroom",
+        "labels": [],
+        "name": "Middle Bathroom",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.292150+00:00",
+        "modified_at": "2026-12-13T00:45:15.292156+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "second_floor",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "guest_bathroom",
+        "labels": [],
+        "name": "Guest Bathroom",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.336202+00:00",
+        "modified_at": "2026-12-13T00:45:15.336208+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "second_floor",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "upstairs_hall",
+        "labels": [],
+        "name": "Upstairs Hall",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.379901+00:00",
+        "modified_at": "2026-12-13T00:45:15.379970+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "first_floor",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "lesson_room",
+        "labels": [],
+        "name": "Lesson Room",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.423768+00:00",
+        "modified_at": "2026-12-13T00:45:15.423775+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "first_floor",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "foyer",
+        "labels": [],
+        "name": "Foyer",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.467675+00:00",
+        "modified_at": "2026-12-13T00:45:15.467681+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "first_floor",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "stairs",
+        "labels": [],
+        "name": "Stairs",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.510492+00:00",
+        "modified_at": "2026-12-13T00:45:15.510499+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "first_floor",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "breakfast_nook",
+        "labels": [],
+        "name": "Breakfast Nook",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.559084+00:00",
+        "modified_at": "2026-12-13T00:45:15.559090+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "first_floor",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "master_bedroom",
+        "labels": [],
+        "name": "Master Bedroom",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.602399+00:00",
+        "modified_at": "2026-12-13T00:45:15.602405+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "first_floor",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "master_bathroom",
+        "labels": [],
+        "name": "Master Bathroom",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.647031+00:00",
+        "modified_at": "2026-12-13T00:45:15.647037+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "first_floor",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "master_closet",
+        "labels": [],
+        "name": "Master Closet",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.691410+00:00",
+        "modified_at": "2026-12-13T00:45:15.691417+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "first_floor",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "master_hall",
+        "labels": [],
+        "name": "Master Hall",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.734708+00:00",
+        "modified_at": "2026-12-13T00:45:15.734714+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "basement",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "basement_bedroom",
+        "labels": [],
+        "name": "Basement Bedroom",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.777551+00:00",
+        "modified_at": "2026-12-13T00:45:15.777558+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "basement",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "basement_bathroom",
+        "labels": [],
+        "name": "Basement Bathroom",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.821071+00:00",
+        "modified_at": "2026-12-13T00:45:15.821077+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "basement",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "utility_room",
+        "labels": [],
+        "name": "Utility Room",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.864828+00:00",
+        "modified_at": "2026-12-13T00:45:15.864834+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "outdoor",
+        "humidity_entity_id": null,
+        "icon": null,
+        "id": "garage",
+        "labels": [],
+        "name": "Garage",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2026-12-13T00:45:15.908506+00:00",
+        "modified_at": "2026-12-13T00:45:15.908512+00:00"
       }
     ]
   }
