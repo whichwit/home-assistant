@@ -1,6 +1,6 @@
 all_lights_off:
   alias: All Lights Off
-  description: Turn off every light and the Garage Switch. Leaves the Garage Coach Light to its dusk-to-dawn automations.
+  description: Turn off every light and the Garage Switch. Leaves the Garage Coach Light alone.
   icon: mdi:lightbulb-group-off
   mode: single
   sequence:

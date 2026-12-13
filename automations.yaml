@@ -1,12 +1,16 @@
 - id: '1783400610718'
   alias: Midnight
-  description: Turn off all lights and the Garage Switch every day at midnight.
+  description: Turn off all lights, the Garage Switch and the Garage Coach Light every day at midnight.
   triggers:
   - trigger: time
     at: 00:00:00
   conditions: []
   actions:
   - action: script.all_lights_off
+    data: {}
+  - action: switch.turn_off
+    target:
+      entity_id: switch.shelly1pmminig4_7c2c676de63c_garage_coach_light
     data: {}
   mode: single
 - id: '1783400610719'
@@ -26,19 +30,5 @@
       entity_id:
       - switch.shelly1pmminig4_7c2c676de63c_garage_coach_light
       - switch.garage_switch
-    data: {}
-  mode: single
-- id: '1783400610720'
-  alias: Dawn
-  description: Turn off the Garage Coach Light 15 minutes before civil dawn.
-  triggers:
-  - trigger: template
-    value_template: >-
-      {{ now() >= as_datetime(states('sensor.sun_next_dawn')) - timedelta(minutes=15) }}
-  conditions: []
-  actions:
-  - action: switch.turn_off
-    target:
-      entity_id: switch.shelly1pmminig4_7c2c676de63c_garage_coach_light
     data: {}
   mode: single
