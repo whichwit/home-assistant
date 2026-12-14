@@ -18,12 +18,14 @@
   description: Turn on the Garage Coach Light, the Outdoor Plug and the Island Lights at civil dusk, when the sun drops 6° below the horizon and outdoor visibility is much reduced.
   triggers:
   - trigger: numeric_state
-    entity_id: sensor.sun_solar_elevation
+    entity_id: sun.sun
+    attribute: elevation
     below: -6
   conditions:
   - condition: state
-    entity_id: binary_sensor.sun_solar_rising
-    state: 'off'
+    entity_id: sun.sun
+    attribute: rising
+    state: false
   actions:
   - action: switch.turn_on
     target:
