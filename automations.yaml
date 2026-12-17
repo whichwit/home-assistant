@@ -114,6 +114,12 @@
     entity_id: binary_sensor.foyer_motion_motion_detection
     to: 'on'
     id: motion
+  - trigger: homeassistant
+    event: start
+    id: motion
+  - trigger: event
+    event_type: automation_reloaded
+    id: motion
   - trigger: state
     entity_id: binary_sensor.foyer_motion_motion_detection
     to: 'off'
@@ -134,6 +140,9 @@
       - condition: state
         entity_id: light.foyer_lights
         state: 'off'
+      - condition: state
+        entity_id: binary_sensor.foyer_motion_motion_detection
+        state: 'on'
       sequence:
       - action: input_boolean.turn_on
         target:
