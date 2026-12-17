@@ -106,3 +106,62 @@
         data:
           transition: 5
   mode: single
+- id: '1783400610723'
+  alias: Foyer Motion Lights
+  description: Fade the Foyer Lights on when the foyer motion sensor sees motion, and off 2 minutes after the last motion. Lights turned on by hand are left on.
+  triggers:
+  - trigger: state
+    entity_id: binary_sensor.foyer_motion_motion_detection
+    to: 'on'
+    id: motion
+  - trigger: state
+    entity_id: binary_sensor.foyer_motion_motion_detection
+    to: 'off'
+    for:
+      minutes: 2
+    id: clear
+  - trigger: state
+    entity_id: light.foyer_lights
+    to: 'off'
+    id: light_off
+  conditions: []
+  actions:
+  - choose:
+    - alias: Motion with the lights off: fade on and remember motion did it
+      conditions:
+      - condition: trigger
+        id: motion
+      - condition: state
+        entity_id: light.foyer_lights
+        state: 'off'
+      sequence:
+      - action: input_boolean.turn_on
+        target:
+          entity_id: input_boolean.foyer_motion_light
+      - action: light.turn_on
+        target:
+          entity_id: light.foyer_lights
+        data:
+          transition: 2
+    - alias: No motion for 2 minutes: fade off only if motion turned them on
+      conditions:
+      - condition: trigger
+        id: clear
+      - condition: state
+        entity_id: input_boolean.foyer_motion_light
+        state: 'on'
+      sequence:
+      - action: light.turn_off
+        target:
+          entity_id: light.foyer_lights
+        data:
+          transition: 5
+    - alias: Lights went off: forget that motion turned them on
+      conditions:
+      - condition: trigger
+        id: light_off
+      sequence:
+      - action: input_boolean.turn_off
+        target:
+          entity_id: input_boolean.foyer_motion_light
+  mode: queued
