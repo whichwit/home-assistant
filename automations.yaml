@@ -127,7 +127,7 @@
   conditions: []
   actions:
   - choose:
-    - alias: Motion with the lights off: fade on and remember motion did it
+    - alias: Motion with the lights off, fade on and remember motion did it
       conditions:
       - condition: trigger
         id: motion
@@ -143,7 +143,7 @@
           entity_id: light.foyer_lights
         data:
           transition: 2
-    - alias: No motion for 2 minutes: fade off only if motion turned them on
+    - alias: No motion for 2 minutes, fade off only if motion turned them on
       conditions:
       - condition: trigger
         id: clear
@@ -156,7 +156,7 @@
           entity_id: light.foyer_lights
         data:
           transition: 5
-    - alias: Lights went off: forget that motion turned them on
+    - alias: Lights went off, forget that motion turned them on
       conditions:
       - condition: trigger
         id: light_off
