@@ -608,6 +608,33 @@
                   "grid_options": {
                     "columns": 12
                   }
+                },
+                {
+                  "type": "tile",
+                  "entity": "automation.foyer_motion_lights",
+                  "state_content": [
+                    "state",
+                    "last_triggered"
+                  ],
+                  "tap_action": {
+                    "action": "perform-action",
+                    "perform_action": "automation.trigger",
+                    "target": {
+                      "entity_id": "automation.foyer_motion_lights"
+                    },
+                    "confirmation": {
+                      "text": "Run this automation now?"
+                    }
+                  },
+                  "icon_tap_action": {
+                    "action": "toggle"
+                  },
+                  "hold_action": {
+                    "action": "more-info"
+                  },
+                  "grid_options": {
+                    "columns": 12
+                  }
                 }
               ]
             },
